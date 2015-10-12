@@ -36,6 +36,8 @@ $db->apply(array(
 
 ### Returns
 
+### Related
+
 ### Example 1
 ```php
 $db->apply(array(
