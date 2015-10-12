@@ -10,13 +10,6 @@ $record->store();
 $record->store(array(
 
 ));
-
-## updater with mapper usage: 
-$record->store(array(
-
-),array(
-
-)); 
 ```
 ### Parameters
 
