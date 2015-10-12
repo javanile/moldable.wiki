@@ -1,4 +1,4 @@
-> Class: SchemaDB\Database
+> Class: Javanile\SchemaDB\Database
 
 
 
