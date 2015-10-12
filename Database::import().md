@@ -1,4 +1,4 @@
-## Method: SchemaDB\Database::import()
+> Method: Javanile\SchemaDB\Database::import( array $list ) : boolean
 
 ### Description
 
