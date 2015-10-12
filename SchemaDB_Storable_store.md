@@ -8,7 +8,11 @@ $record->store();
 
 ## updater usage: 
 $record->store(array(
-
+  'Field_1' => 'value',
+  'Field_2' => 'value',
+  .
+  .
+  'Field_N' => 'value',
 ));
 ```
 ### Parameters
