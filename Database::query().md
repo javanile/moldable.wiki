@@ -1,4 +1,4 @@
-## Method: SchemaDB\Database::query()
+> Method: Javanile\SchemaDB\Database::query( array $query ) : array
 
 ### Description
 
