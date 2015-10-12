@@ -1,4 +1,4 @@
-## class: SchemaDB\Database
+## Class: SchemaDB\Database
 
 ### Description
 
