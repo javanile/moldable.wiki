@@ -1,4 +1,4 @@
-## SchemaDB\Database::import()
+## Method: SchemaDB\Database::import()
 
 ### Description
 
