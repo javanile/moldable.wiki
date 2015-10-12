@@ -1,35 +1,31 @@
-## SchemaDB\Database::apply()
+## SchemaDB\Database::import()
 
 ### Description
 
 ```php
-$db->apply(array(
-  'Table_1' => array(
-     'Filed_1' => 'notation',
-     'Filed_2' => 'notation',
+$db->import('Table_name', array(
+  array(
+     'Filed_1' => 'Value',
+     'Filed_2' => 'Value',
      .
      .
-     .
-     'Filed_N' => 'notation',
+     'Filed_N' => 'Value',
   ),
-  'Table_2' => array(
-     'Filed_1' => 'notation',
-     'Filed_2' => 'notation',
+  array(
+     'Filed_1' => 'Value',
+     'Filed_2' => 'Value',
      .
      .
-     .
-     'Filed_N' => 'notation',
+     'Filed_N' => 'Value',
   ),
   .
   .
-  .
-  'Table_N' => array(
-     'Filed_1' => 'notation',
-     'Filed_2' => 'notation',
+  array(
+     'Filed_1' => 'Value',
+     'Filed_2' => 'Value',
      .
      .
-     .
-     'Filed_N' => 'notation',
+     'Filed_N' => 'Value',
   ),
 ));
 ```
