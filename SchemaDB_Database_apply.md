@@ -38,6 +38,8 @@ $db->apply(array(
 ### Return value
 
 ### See also
+ - [[SchemaDB\Database](SchemaDB_Database)]
+ - [[SchemaDB\Database::update()](SchemaDB_Database_update)]
 
 ### Example 1 - Create database from JSON file
 ```php
