@@ -1,4 +1,4 @@
-## SchemaDB\Database::apply()
+## Method: SchemaDB\Database::apply()
 
 ### Description
 
