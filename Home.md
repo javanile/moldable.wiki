@@ -9,4 +9,4 @@ You are able to:
  - write data from your databases faster [[SchemaDB\Database::insert()](SchemaDB_Database_insert)]
  - maintain the database well organized and formatted for your applications [[SchemaDB\Storable](SchemaDB_Storable)]
  - read data for your application faster [[SchemaDB\Storable::query()](SchemaDB_Storable_query)]
- - data for your application faster [[SchemaDB\Storable::store()](SchemaDB_Storable_store)]
+ - write data for your application faster [[SchemaDB\Storable::store()](SchemaDB_Storable_store)]
