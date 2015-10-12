@@ -36,9 +36,8 @@ $db->apply(array(
  - **Notation**: a constat value like 0, 1, '', or extended notation 
  
 ### Return value
-an array with sql queries sended to database
-or
-false if no database tables are updated
+- **array** with sql queries sended to database or
+- **false** if no database tables are updated
 
 ### See also
  - [[SchemaDB\Database](SchemaDB_Database)]
