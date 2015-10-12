@@ -3,8 +3,8 @@
 ## What you can do with SchemaDB
 
 You are able to:
- - create a database [Database::apply()]
- - modify the schema of a database [[SchemaDB\Database::update()](SchemaDB_Database_update)]
+ - create a database [[Database::apply()]] 
+ - modify the schema of a database [[Database::update()]]
  - import data on a database [[SchemaDB\Database::import()](SchemaDB_Database_import)]
  - read data from your databases faster [[SchemaDB\Database::query()](SchemaDB_Database_query)]
  - write data from your databases faster [[SchemaDB\Database::insert()](SchemaDB_Database_insert)]
