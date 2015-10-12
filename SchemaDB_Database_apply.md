@@ -1,5 +1,6 @@
-# SchemaDB\Database::apply()
+## SchemaDB\Database::apply()
 
+### Description
 
 ```php
 $db->apply(array(
@@ -32,16 +33,29 @@ $db->apply(array(
   ),
 ));
 ```
-### Arguments
+### Parameters
 
-### Returns
+### Return value
 
-### Related
+### See also
 
-### Example 1
+### Example 1 - Create database from JSON file
 ```php
 $db->apply(array(
 
 ));
 ```
  
+### Example 2 - Create database from INI file
+```php
+$db->apply(array(
+
+));
+```
+ 
+### Example 3 - Create database from XML file
+```php
+$db->apply(array(
+
+));
+```
