@@ -9,7 +9,6 @@ $db->apply(array(
      'Filed_2' => 'notation',
      .
      .
-     .
      'Filed_N' => 'notation',
   ),
   'Table_2' => array(
@@ -17,10 +16,8 @@ $db->apply(array(
      'Filed_2' => 'notation',
      .
      .
-     .
      'Filed_N' => 'notation',
   ),
-  .
   .
   .
   'Table_N' => array(
@@ -28,14 +25,19 @@ $db->apply(array(
      'Filed_2' => 'notation',
      .
      .
-     .
      'Filed_N' => 'notation',
   ),
 ));
 ```
 ### Parameters
-
+Table_1 . . . Table_N: Tables name 
+Field_1 . . . Field_N: Fields name
+notation: a constat value like 0, 1, '', or extended notation 
+ 
 ### Return value
+an array with sql queries sended to database
+or
+false if no database tables are updated
 
 ### See also
  - [[SchemaDB\Database](SchemaDB_Database)]
