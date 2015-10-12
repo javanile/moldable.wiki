@@ -1,4 +1,4 @@
-## SchemaDB\Database::insert()
+> Method: Javanile\SchemaDB\Database::insert( array $record ) : int
 
 ### Description
 
