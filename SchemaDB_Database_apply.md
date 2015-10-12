@@ -5,34 +5,35 @@
 ```php
 $db->apply(array(
   'Table_1' => array(
-     'Filed_1' => 'notation',
-     'Filed_2' => 'notation',
+     'Filed_1' => 'Notation',
+     'Filed_2' => 'Notation',
      .
      .
-     'Filed_N' => 'notation',
+     'Filed_N' => 'Notation',
   ),
   'Table_2' => array(
-     'Filed_1' => 'notation',
-     'Filed_2' => 'notation',
+     'Filed_1' => 'Notation',
+     'Filed_2' => 'Notation',
      .
      .
-     'Filed_N' => 'notation',
+     'Filed_N' => 'Notation',
   ),
   .
   .
   'Table_N' => array(
-     'Filed_1' => 'notation',
-     'Filed_2' => 'notation',
+     'Filed_1' => 'Notation',
+     'Filed_2' => 'Notation',
      .
      .
-     'Filed_N' => 'notation',
+     'Filed_N' => 'Notation',
   ),
 ));
 ```
+
 ### Parameters
-Table_1 . . . Table_N: Tables name 
-Field_1 . . . Field_N: Fields name
-notation: a constat value like 0, 1, '', or extended notation 
+ - **Table_1 . . . Table_N**: Tables name 
+ - **Field_1 . . . Field_N**: Fields name
+ - **Notation**: a constat value like 0, 1, '', or extended notation 
  
 ### Return value
 an array with sql queries sended to database
