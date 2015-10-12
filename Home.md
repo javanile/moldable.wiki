@@ -1,6 +1,7 @@
 # SchemaDB (another way)
 
-# What you can do with SchemaDB
+## What you can do with SchemaDB
+
 You are able to:
  - create a database [[SchemaDB\Database::apply()](SchemaDB_Database_apply)]
  - modify the schema of a database [[SchemaDB\Database::update()](SchemaDB_Database_update)]
