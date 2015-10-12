@@ -1,4 +1,4 @@
-## SchemaDB\Database::apply()
+> Method: Javanile\SchemaDB\Database::update( array $schema) : array
 
 ### Description
 
