@@ -1,4 +1,4 @@
-## Method: SchemaDB\Storable::store()
+> Method: SchemaDB\Storable::store()
 
 ### Description
 
