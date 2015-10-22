@@ -1,4 +1,4 @@
-> Method: Javanile\SchemaDB\Database::update( array $schema ) : array
+> Method: Javanile\SchemaDB\Database::alter( array $schema ) : array
 
 ### Description
 
@@ -9,7 +9,6 @@ $db->apply(array(
      'Filed_2' => 'notation',
      .
      .
-     .
      'Filed_N' => 'notation',
   ),
   'Table_2' => array(
@@ -17,16 +16,13 @@ $db->apply(array(
      'Filed_2' => 'notation',
      .
      .
-     .
      'Filed_N' => 'notation',
   ),
-  .
   .
   .
   'Table_N' => array(
      'Filed_1' => 'notation',
      'Filed_2' => 'notation',
-     .
      .
      .
      'Filed_N' => 'notation',
