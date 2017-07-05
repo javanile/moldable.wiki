@@ -1,4 +1,4 @@
-# SchemaDB (another way)
+# Getting Started
 
 ## What you can do with SchemaDB
 
