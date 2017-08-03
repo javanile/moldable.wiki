@@ -4,9 +4,9 @@
 
 ```php
 $db->apply([
-  'table' => [
-     'field' => 'notation',
-  ]
+  'table1' => [ 'field1' => 'notation', 'field2' => 'notation', ...],
+  'table2' => [ 'field1' => 'notation', 'field2' => 'notation', ...],
+  ...
 ]);
 ```
 
