@@ -1,33 +1,13 @@
-> Method: Javanile\SchemaDB\Database::apply( array $schema ) : array
+> Method: Javanile\Moldable\Database::apply( array $schema ) : array
 
 ### Description
 
 ```php
-$db->apply(array(
-  'Table_1' => array(
-     'Filed_1' => 'Notation',
-     'Filed_2' => 'Notation',
-     .
-     .
-     'Filed_N' => 'Notation',
-  ),
-  'Table_2' => array(
-     'Filed_1' => 'Notation',
-     'Filed_2' => 'Notation',
-     .
-     .
-     'Filed_N' => 'Notation',
-  ),
-  .
-  .
-  'Table_N' => array(
-     'Filed_1' => 'Notation',
-     'Filed_2' => 'Notation',
-     .
-     .
-     'Filed_N' => 'Notation',
-  ),
-));
+$db->apply([
+  'table' => [
+     'field' => 'notation',
+  ]
+]);
 ```
 
 ### Parameters
