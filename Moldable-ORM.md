@@ -1,4 +1,4 @@
-## Store object {#store-object}
+## Store object
 ```php
 use Javanile\Moldable\Storable;
 class People extends Storable 
@@ -27,7 +27,7 @@ class People extends Readable
 }
 ```
 
-### Load object by primary key {#load-object-by-primary-key}
+### Load object by primary key
 ```php
 $primaryKey = 1;
 $people = People::load($primaryKey)
