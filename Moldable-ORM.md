@@ -19,6 +19,7 @@ $frank->store();
 
 
 ## Load object
+To load objects from database, you must use a model class that extends `Readable` or `Storable`
 ```php
 use Javanile\Moldable\Readable;
 class People extends Readable 
