@@ -1,8 +1,9 @@
-# Getting Started
+# Get Started
 
-## What you can do with SchemaDB
+ - [Moldable ORM](https://github.com/javanile/moldable/wiki/Moldable-ORM): Manage persistent object in your web application
+ - [DB Manipulation](https://github.com/javanile/moldable/wiki/Work-with-Database): Work with Database through advanced scripting tools
 
-You are able to:
+## API Documentations
  - create a database [[Database::apply()]] 
  - modify the schema of a database [[Database::alter()]]
  - import data on a database [[Database::import()]]
