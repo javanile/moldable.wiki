@@ -8,13 +8,12 @@ class People extends Storable
 }
 ```
 
+
 ### Store object as is
 ```php
 $primaryKey = 1;
 $people = People::load($primaryKey)
 ```
-
-
 
 
 ## Load object
@@ -27,9 +26,10 @@ class People extends Readable
 }
 ```
 
+
 ### Load object by primary key
 ```php
 $primaryKey = 1;
-$people = People::load($primaryKey)
+$frank = People::load($primaryKey)
 ```
 
