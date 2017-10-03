@@ -1,4 +1,5 @@
 ## Store object
+To save an object in the database, you must use a model class that extends `\Javanile\Moldable\Storable`
 ```php
 use Javanile\Moldable\Storable;
 class People extends Storable 
@@ -11,8 +12,9 @@ class People extends Storable
 
 ### Store object as is
 ```php
-$primaryKey = 1;
-$people = People::load($primaryKey)
+$frank = new People();
+$frank->name = 'Frank';
+$frank->store();
 ```
 
 
