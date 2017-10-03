@@ -1,5 +1,5 @@
 ## Store object
-To save an object in the database, you must use a model class that extends `\Javanile\Moldable\Storable`
+To save an object in the database, you must use a model class that extends `Storable`
 ```php
 use Javanile\Moldable\Storable;
 class People extends Storable 
