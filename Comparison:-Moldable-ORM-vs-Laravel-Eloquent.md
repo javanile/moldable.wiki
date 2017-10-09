@@ -5,7 +5,7 @@ Moldable ORM make a comparison between actual state and requested new schema lik
 then move the database to change itself.
 
 ### 2. More concise and simple
-Laravel Eloquent for a correct usage needs to understand and apply Collection convention and factorizations to bulk for one record of a list o get one field of a record or use horrible 'pluck'. 
+Laravel Eloquent for a correct usage needs to understand and apply Collections convention and factorizations to bulk for one record of a list o get one field of a record or use horrible 'pluck'. 
 Moldable ORM uses an array as pseudo-query and extends it in an intuitive way.
 
 ```php
