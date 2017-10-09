@@ -15,3 +15,7 @@ $myField = Model::where('name', 'John Doe')->first()->my_field;
 // Moldable
 $myField = Model::first(['name' => 'John Doe'], 'my_field'); 
 ```
+
+### 3. Precisions of decisions
+Laravel Eloquent model and related database table can be dissonant because we need to declare migrations and model fields in two different points of the codebase.
+Moldable ORM guaranty everytime that database fit perfectly the model settings, any new field, any new type to hold data or relation is in a real-time aligned by Moldable ORM.
